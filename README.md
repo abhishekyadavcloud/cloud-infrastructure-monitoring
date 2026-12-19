@@ -108,6 +108,22 @@ While working on this project, I learned how to:
 - [ ] Troubleshooting documentation
 - [ ] Incident response testing
 - [ ] Screenshots and configuration files
+      
+## Grafana Workload Test
+
+Before workload - CPU 2.7%, RAM 56%.
+![Before workload](01-before-workload.png)
+
+During workload - CPU 11.7%, RAM 60.1%.
+![During workload](02-during-workload.png)
+
+Increased workload - CPU 13%, RAM 60.1%.
+![Increased workload](03-increased-workload.png)
+
+Final workload - CPU 14.3%, RAM 60.2%.
+![Final workload](04-final-workload.png)
+
+Result - CPU increased from 2.7% to 14.3%, while RAM stayed around 56% to 60%.
 
 ## What's Next?
 
